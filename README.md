@@ -251,44 +251,6 @@ implementation 'androidx.constraintlayout:constraintlayout:2.1.4'
 
 ---
 
-ESTRUCTURA DEL PROYECTO
-
-app/
-├── src/
-│   └── main/
-│       ├── java/com/devst/app/
-│       │   ├── LoginActivity.java
-│       │   ├── HomeActivity.java
-│       │   ├── PerfilActivity.java
-│       │   ├── CamaraActivity.java
-│       │   ├── UbicacionActivity.java
-│       │   ├── BrilloActivity.java
-│       │   ├── VibracionActivity.java
-│       │   ├── VolumenActivity.java
-│       │   ├── BrujulaActivity.java (NUEVO)
-│       │   ├── MovimientoActivity.java (NUEVO)
-│       │   ├── BateriaActivity.java (NUEVO)
-│       │   └── TemperaturaActivity.java (NUEVO)
-│       ├── res/
-│       │   ├── layout/
-│       │   │   ├── activity_login.xml
-│       │   │   ├── activity_home.xml
-│       │   │   ├── activity_bateria.xml (NUEVO)
-│       │   │   ├── activity_brujula.xml (NUEVO)
-│       │   │   ├── activity_movimiento.xml (NUEVO)
-│       │   │   └── activity_temperatura.xml (NUEVO)
-│       │   ├── drawable/
-│       │   │   └── ic_compass.xml (NUEVO)
-│       │   ├── values/
-│       │   │   ├── colors.xml
-│       │   │   ├── strings.xml
-│       │   │   └── themes.xml
-│       │   └── xml/
-│       │       └── ruta_archivo.xml
-│       └── AndroidManifest.xml
-└── build.gradle
-
----
 
 INSTALACION Y COMPILACION
 
@@ -297,32 +259,6 @@ Requisitos:
 - JDK 17
 - Android SDK API 34
 - Gradle 8.x
-
-Pasos para compilar:
-
-1. Clonar el repositorio:
-   git clone [URL_DEL_REPOSITORIO]
-   cd [NOMBRE_DEL_PROYECTO]
-
-2. Abrir en Android Studio:
-   File -> Open -> Seleccionar carpeta del proyecto
-
-3. Sincronizar Gradle:
-   Android Studio sincronizara automaticamente
-   O manualmente: File -> Sync Project with Gradle Files
-
-4. Compilar APK Debug:
-   ./gradlew assembleDebug
-
-5. Ubicacion del APK:
-   app/build/outputs/apk/debug/app-debug.apk
-
-Instalar en dispositivo:
-adb install app/build/outputs/apk/debug/app-debug.apk
-
-O usar el boton Run en Android Studio
-
----
 
 PRUEBAS REALIZADAS
 
@@ -369,48 +305,6 @@ Retos Superados:
 4. Gestion de permisos en runtime con ActivityResultLauncher
 5. Animaciones complejas en brujula con RotateAnimation
 
-Mejoras Implementadas:
-- Validaciones exhaustivas en todos los formularios
-- Manejo de errores con try-catch y mensajes claros
-- UI/UX mejorada con Material Design 3
-- Codigo modular y reutilizable
-- Comentarios en espanol para mejor comprension
-
-Proximas Mejoras:
-- Implementar base de datos SQLite para persistencia
-- Agregar mas animaciones y transiciones
-- Modo oscuro (Dark Theme)
-- Internacionalizacion (i18n)
-
----
-
-REFERENCIAS Y RECURSOS
-
-- Documentacion oficial de Android: https://developer.android.com
-- Material Design 3: https://m3.material.io/
-- Android Intents Guide: https://developer.android.com/guide/components/intents-filters
-- Android Sensors Overview: https://developer.android.com/guide/topics/sensors/sensors_overview
-- Battery Manager API: https://developer.android.com/reference/android/os/BatteryManager
-
----
-
-LICENCIA
-
-Este proyecto es desarrollado con fines educativos para la asignatura de Programacion Android de Santo Tomas.
-
----
-
-CONTACTO
-
-Equipo de Desarrollo:
-- [Nombre 1] - [email@ejemplo.com]
-- [Nombre 2] - [email@ejemplo.com]
-
-Docente: [Nombre del Profesor]
-Fecha de Entrega: Jueves 16 de Octubre de 2025
-
----
-
 Gracias por revisar nuestro proyecto
 
-Hecho por [Nombres del Equipo]
+Hecho por Jhon Hernandez
