@@ -1,0 +1,158 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical">
+
+    <com.google.android.material.appbar.MaterialToolbar
+        android:id="@+id/toolbarMovimiento"
+        android:layout_width="match_parent"
+        android:layout_height="?attr/actionBarSize"
+        android:background="@color/brand_primary"
+        app:titleTextColor="@android:color/white"/>
+
+    <ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="match_parent">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:padding="24dp">
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="📱 Detector de Movimiento"
+                android:textSize="24sp"
+                android:textStyle="bold"
+                android:textColor="@color/text_main"
+                android:layout_gravity="center"
+                android:layout_marginBottom="24dp"/>
+
+            <TextView
+                android:id="@+id/tvEstado"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="🟢 Dispositivo Estable"
+                android:textSize="20sp"
+                android:textStyle="bold"
+                android:gravity="center"
+                android:padding="16dp"
+                android:background="@drawable/bg_card"
+                android:elevation="4dp"
+                android:layout_marginBottom="32dp"/>
+
+            <!-- Eje X -->
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Eje X (Horizontal)"
+                android:textSize="14sp"
+                android:textStyle="bold"
+                android:textColor="@color/text_dim"
+                android:layout_marginBottom="4dp"/>
+
+            <TextView
+                android:id="@+id/tvValorX"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="X: 0.00 m/s²"
+                android:textSize="16sp"
+                android:textColor="@color/text_main"
+                android:layout_marginBottom="8dp"/>
+
+            <ProgressBar
+                android:id="@+id/progressX"
+                style="?android:attr/progressBarStyleHorizontal"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:max="100"
+                android:progress="50"
+                android:layout_marginBottom="24dp"/>
+
+            <!-- Eje Y -->
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Eje Y (Vertical)"
+                android:textSize="14sp"
+                android:textStyle="bold"
+                android:textColor="@color/text_dim"
+                android:layout_marginBottom="4dp"/>
+
+            <TextView
+                android:id="@+id/tvValorY"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Y: 0.00 m/s²"
+                android:textSize="16sp"
+                android:textColor="@color/text_main"
+                android:layout_marginBottom="8dp"/>
+
+            <ProgressBar
+                android:id="@+id/progressY"
+                style="?android:attr/progressBarStyleHorizontal"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:max="100"
+                android:progress="50"
+                android:layout_marginBottom="24dp"/>
+
+            <!-- Eje Z -->
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Eje Z (Profundidad)"
+                android:textSize="14sp"
+                android:textStyle="bold"
+                android:textColor="@color/text_dim"
+                android:layout_marginBottom="4dp"/>
+
+            <TextView
+                android:id="@+id/tvValorZ"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Z: 0.00 m/s²"
+                android:textSize="16sp"
+                android:textColor="@color/text_main"
+                android:layout_marginBottom="8dp"/>
+
+            <ProgressBar
+                android:id="@+id/progressZ"
+                style="?android:attr/progressBarStyleHorizontal"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:max="100"
+                android:progress="50"
+                android:layout_marginBottom="24dp"/>
+
+            <!-- Magnitud total -->
+            <TextView
+                android:id="@+id/tvMagnitud"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Magnitud: 0.00 m/s²"
+                android:textSize="18sp"
+                android:textStyle="bold"
+                android:textColor="@color/brand_primary"
+                android:gravity="center"
+                android:padding="12dp"
+                android:background="@drawable/bg_card"
+                android:elevation="2dp"/>
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="💡 Sacude el dispositivo para detectar movimiento"
+                android:textSize="12sp"
+                android:textColor="@color/text_dim"
+                android:gravity="center"
+                android:layout_marginTop="16dp"/>
+
+        </LinearLayout>
+    </ScrollView>
+
+</LinearLayout>

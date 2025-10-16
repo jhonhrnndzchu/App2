@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="280dp"
+    android:height="280dp"
+    android:viewportWidth="280"
+    android:viewportHeight="280">
+
+    <!-- Círculo exterior -->
+    <path
+        android:fillColor="#E0E0E0"
+        android:pathData="M140,10 A130,130 0 1,1 139.9,10 Z"/>
+
+    <!-- Círculo interior -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M140,30 A110,110 0 1,1 139.9,30 Z"/>
+
+    <!-- Marcas cardinales N,S,E,W -->
+    <path
+        android:fillColor="#333333"
+        android:pathData="M140,40 L135,60 L145,60 Z"/>
+    
+    <path
+        android:fillColor="#B71C1C"
+        android:pathData="M140,240 L135,220 L145,220 Z"/>
+    
+    <path
+        android:fillColor="#666666"
+        android:pathData="M220,140 L240,135 L240,145 L220,140 Z"/>
+    
+    <path
+        android:fillColor="#666666"
+        android:pathData="M60,140 L40,135 L40,145 L60,140 Z"/>
+
+    <!-- Aguja de la brújula -->
+    <path
+        android:fillColor="#B71C1C"
+        android:pathData="M140,70 L125,140 L140,160 Z"/>
+    
+    <path
+        android:fillColor="#1565C0"
+        android:pathData="M140,70 L155,140 L140,160 Z"/>
+
+    <!-- Centro -->
+    <path
+        android:fillColor="#FFC107"
+        android:pathData="M140,140 m-15,0 a15,15 0 1,1 30,0 a15,15 0 1,1 -30,0"/>
+
+    <!-- Letras N, S, E, W -->
+    <path
+        android:fillColor="#000000"
+        android:pathData="M135,25 L135,35 L137,25 L137,35 M145,25 L142,35 M142,25 L145,35"/>
+    
+    <path
+        android:fillColor="#000000"
+        android:pathData="M135,245 L135,252 Q135,255 138,255 Q141,255 141,252 L141,248 Q141,245 138,245 Q135,245 135,248"/>
+    
+    <path
+        android:fillColor="#000000"
+        android:pathData="M248,135 L248,145 L255,145 L248,135 L255,135"/>
+    
+    <path
+        android:fillColor="#000000"
+        android:pathData="M25,135 L25,145 L30,140 L25,135 L30,145 L32,135 L32,145"/>
+
+</vector>
